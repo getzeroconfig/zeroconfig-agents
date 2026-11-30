@@ -35,8 +35,8 @@
 | Server card | https://api.zeroconfig.cloud/mcp/server-card |
 | Install instructions (all clients) | https://api.zeroconfig.cloud/v1/connect (JSON); human version on https://app.zeroconfig.cloud (Connect page) |
 | Support email | run@zeroconfig.cloud *(must forward to the owner's inbox first, see prerequisites)* |
-| Privacy policy | https://zeroconfig.cloud/privacy *(to publish, see prerequisites)* |
-| Terms of service | https://zeroconfig.cloud/terms *(to publish)* |
+| Privacy policy | https://zeroconfig.cloud/privacy |
+| Terms of service | https://zeroconfig.cloud/terms |
 | Categories | Developer tools, Deployment, Hosting, Productivity |
 | Public GitHub org (planned) | `getzeroconfig` (repo `zeroconfig-agents`). **Not** the owner's personal account |
 | MCP Registry name | `cloud.zeroconfig/run`. This is the registry's required reverse-DNS form of zeroconfig.cloud; the display title is "ZeroConfig". The owner publishes it with Claude Code; it's already DNS-verified |
@@ -138,7 +138,7 @@
 ## Status log
 | Channel | Status | Date | Notes |
 |---|---|---|---|
-| P1 legal pages | todo | | |
+| P1 legal pages | done 2026-11-30: live at /privacy, /terms, /acceptable-use | | |
 | P2 support mail | todo | | |
 | P3–P5 assets | todo | | |
 | P6 GitHub org | done: repo public at github.com/getzeroconfig/zeroconfig-agents | 2026-11-30 | |
