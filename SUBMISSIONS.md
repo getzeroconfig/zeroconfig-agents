@@ -141,9 +141,9 @@
 | P1 legal pages | todo | | |
 | P2 support mail | todo | | |
 | P3–P5 assets | todo | | |
-| P6 GitHub org | todo | | |
+| P6 GitHub org | done: repo public at github.com/getzeroconfig/zeroconfig-agents | 2026-11-30 | |
 | P7 reviewer account | todo | | |
-| MCP Registry | ready, waiting for owner | | |
+| MCP Registry | ready; owner chose to publish after legal pages are live | | |
 | Anthropic connector | todo | | |
 | Anthropic plugin | todo | | |
 | OpenAI plugin | todo | | |
