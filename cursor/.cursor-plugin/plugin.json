@@ -1,0 +1,7 @@
+{
+  "name": "zeroconfig",
+  "version": "1.0.0",
+  "description": "Deploy websites and apps to ZeroConfig from Cursor.",
+  "author": "ZeroConfig",
+  "homepage": "https://zeroconfig.cloud"
+}

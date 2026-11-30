@@ -1,0 +1,8 @@
+{
+  "name": "zeroconfig",
+  "version": "1.0.0",
+  "description": "Deploy websites and apps to ZeroConfig: analyze, estimate cost, build in a sandbox, go live, roll back.",
+  "author": { "name": "ZeroConfig", "email": "run@zeroconfig.cloud" },
+  "homepage": "https://zeroconfig.cloud",
+  "keywords": ["deploy", "hosting", "mcp", "static-site", "workers"]
+}

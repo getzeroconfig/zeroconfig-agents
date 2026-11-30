@@ -1,0 +1,8 @@
+{
+  "name": "zeroconfig",
+  "owner": { "name": "ZeroConfig", "email": "run@zeroconfig.cloud" },
+  "metadata": { "description": "ZeroConfig: you build it, we run it. Deploy from Claude Code." },
+  "plugins": [
+    { "name": "zeroconfig", "source": "./plugins/zeroconfig", "description": "Deploy sites and apps to ZeroConfig from Claude Code (MCP server + deploy skill).", "category": "deployment" }
+  ]
+}

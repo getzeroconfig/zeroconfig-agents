@@ -1,0 +1,7 @@
+{
+  "name": "zeroconfig",
+  "version": "1.0.0",
+  "description": "Deploy websites and apps to ZeroConfig from Gemini CLI.",
+  "mcpServers": { "zeroconfig": { "httpUrl": "https://api.zeroconfig.cloud/mcp" } },
+  "contextFileName": "GEMINI.md"
+}

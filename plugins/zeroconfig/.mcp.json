@@ -1,0 +1,1 @@
+{ "mcpServers": { "zeroconfig": { "type": "http", "url": "https://api.zeroconfig.cloud/mcp" } } }

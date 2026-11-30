@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cloud.zeroconfig/run",
+  "title": "ZeroConfig",
+  "description": "Deploy websites and apps from your AI assistant: build, go live, roll back.",
+  "version": "1.0.0",
+  "websiteUrl": "https://zeroconfig.cloud",
+  "remotes": [{ "type": "streamable-http", "url": "https://api.zeroconfig.cloud/mcp" }]
+}
